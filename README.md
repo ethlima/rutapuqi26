@@ -2,7 +2,7 @@
 ## Ruta de Puqi – Blockchain x IA  
 Iniciativa gracias Ethereum Lima y Arbitrum
 
-
+![Portada Ruta Puqi](/images/ruta.png)
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=29B6F6&width=600&lines=Construyendo+el+futuro+Web3;Cultivando+el+jard%C3%ADn+infinito+de+Ethereum;Sembrando+ideas+y+cosechando+innovaci%C3%B3n;Aprende.+Crea.+Construye.;Cada+bloque+es+una+semilla.;Comunidad+abierta+y+descentralizada;De+Lima+para+el+mundo+%F0%9F%8C%90;Donde+la+educaci%C3%B3n+y+la+tecnolog%C3%ADa+florecen;El+ecosistema+crece+juntos+%F0%9F%8C%B1;We+are+part+of+Ethereum's+Infinite+Garden+%E2%9C%A8" alt="Typing SVG" />
