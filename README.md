@@ -1,6 +1,17 @@
 # Bases del Concurso Interuniversitario de Ideas  
 ## Ruta de Puqi – Blockchain x IA  
-Iniciativa gracias Ethereum Lima y Arbitrum
+
+<p align="center">
+  <b>Organiza:</b> Ethereum Lima  
+  <br/>
+  <b>Aliado:</b> Arbitrum  
+  <br/>
+  <b>Gran Premio gracias a:</b> Takenos
+</p>
+
+![Status](https://img.shields.io/badge/Estado-Convocatoria%20Abierta-blue)
+![Blockchain](https://img.shields.io/badge/Blockchain-Ethereum-3C3C3D)
+![IA](https://img.shields.io/badge/Inteligencia-Artificial-purple)
 
 ![Portada Ruta Puqi](/images/ruta.png)
 
