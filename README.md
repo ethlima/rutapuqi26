@@ -42,11 +42,11 @@ El concurso forma parte del **Reto Central** en cada universidad visitada.
 
 ## 2. Reto Central
 
-> “Dar una solución con Blockchain y los conceptos brindados en la charla, para un problema dentro de su universidad / instituto.”
+> “Dar una solución con Blockchain y los conceptos brindados en la charla, para un problema dentro de su universidad / instituto o dentro de sus carreras o campos de estudio.”
 
 Cada equipo debe:
 
-- Identificar un problema real dentro de la universidad donde se realiza la charla.
+- Identificar un problema real dentro de la universidad donde se realiza la charla o en sus carreras.
 - Justificar su relevancia.
 - Proponer una solución utilizando:
   - Blockchain (Ethereum, Arbitrum, smart contracts, etc.), y/o
@@ -63,9 +63,7 @@ Cada equipo debe:
 
 Para postular al premio, se debe:
 
-- ✔ Asistir presencialmente a la charla.
-- ✔ Estar matriculado en el campus virtual (la matrícula se realiza únicamente a quienes asisten al evento).
-- ✔ Resolver las actividades del campus.
+- ✔ Asistir presencialmente a la charla (Al menos 1 del equipo).
 - ✔ Enviar el video demo dentro del plazo establecido (4 días después de la charla), por el campus virtual, solo la envía 1 del equipo con el siguiente formato:
   - Carátula con Nombres de Integrantes y Nombre de Equipo
   - Material principal (Video y Recursos).
@@ -74,13 +72,9 @@ Para postular al premio, se debe:
 
 ## 4. Certificación
 
-Para obtener la **certificación oficial de participación de Ethereum Lima**, es obligatorio:
+Para obtener la **certificación oficial de participación de Ethereum Lima**:
 
-- Estar matriculado en el campus virtual.
-- Completar las **3 actividades** asignadas en el campus.
-- Cumplir con los requisitos dentro del plazo indicado.
-
-La certificación no se otorga únicamente por asistencia.
+- La Certificación se enviará después de que todos los equipos hayan enviado sus proyectos, es importante que llenen el formulario que se brindará para la entrega de sus proyectos.
 
 ---
 
@@ -95,7 +89,7 @@ El video debe:
 - Mostrar cómo se aplican conceptos de Blockchain y/o IA.
 - Describir brevemente la viabilidad de la propuesta.
 
-Formato: enlace enviado a través del campus virtual.
+Formato: enlace enviado a través de la plataforma.
 
 ---
 
